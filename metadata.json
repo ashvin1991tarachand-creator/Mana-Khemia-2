@@ -1,0 +1,6 @@
+{
+  "name": "Mana Khemia 2: Al-Revis Workshop",
+  "description": "Comprehensive digital companion for Mana Khemia 2: Fall of Alchemy featuring Cauldron Synthesis with interactive Ether Wheel, Grow Book skill tree, Dual Protagonists, Burst Combat Arena, World Dungeons & Gathering, Bestiary, 73-track OST Synthesizer, Video Cinema, and AI Grimoire.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
